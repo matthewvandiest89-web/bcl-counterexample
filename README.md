@@ -9,6 +9,8 @@ unbalanced partitions of triangle-free graphs* by Matthew Leroy van Diest (ORCID
 e(A) + e(Aᶜ) over the sets A of size k is exactly 3mk − 16m² for 8m ≤ k ≤ 10m. For n = 32r and |A| = 19r this is 50r²,
 while the conjecture predicts 48r² (up to o(n²)).
 
+**Paper and archive.** [doi:10.5281/zenodo.25522033](https://doi.org/10.5281/zenodo.25522033)
+
 **Status.** The theorem is fully formalised in Lean 4. The paper has not yet been peer reviewed.
 
 ## Contents
@@ -31,4 +33,4 @@ assistance from ChatGPT (OpenAI) and Claude (Anthropic). ChatGPT found the count
 
 ## Licence
 
-Code (Lean, Python, C): [Apache License 2.0](LICENSE).
+Code (Lean, Python, C): [Apache License 2.0](LICENSE). The paper, archived on Zenodo, is under CC BY 4.0.
