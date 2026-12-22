@@ -1,0 +1,5 @@
+'BCL.graph_cliqueFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCL.graph_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCL.example_19_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCL.not_conjectureAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCL.not_conjecture14' depends on axioms: [propext, Classical.choice, Quot.sound]
